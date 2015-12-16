@@ -1,1 +1,1 @@
-  [UNITY3D.HELP](http://www.unity3d.help) [Github Page](http://http://keylexiao.github.io/SmartUIBuilderFramework)   `Email:keylexiao@gmail.com` `交流群 137728654`
+  [UNITY3D.HELP](http://www.unity3d.help) [Github Page](http://www.keylexiao.github.io/SmartUIBuilderFramework)   `Email:keylexiao@gmail.com` `交流群 137728654`
